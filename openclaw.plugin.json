@@ -1,0 +1,13 @@
+{
+  "name": "finclaw",
+  "version": "1.0.0",
+  "description": "56个金融分析skills，覆盖股票、基金、债券、期货、外汇等",
+  "author": "Your Name",
+  "license": "MIT",
+  "skills": ["skills"],
+  "metadata": {
+    "category": "finance",
+    "tags": ["stock", "fund", "bond", "futures", "forex", "analysis"],
+    "skillsCount": 56
+  }
+}
